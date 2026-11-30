@@ -84,9 +84,9 @@ pages = {}
 
 # ---------- home ----------
 pages["index.html"] = head("Munyao Mbui Sartorial | Bespoke suits & made-to-measure tailoring, Nairobi", "Bespoke suits, wedding outfits, African attire and corporate uniforms, made to measure on Tom Mboya Street, Nairobi. Choose your fabric and book a fitting on WhatsApp.", "index.html") + header("index.html") + hero(
-    "mm-12", "Bespoke tailoring · Nairobi CBD", "Made to measure.<br><em>Ready in time.</em>",
+    "mm-14", "Bespoke tailoring · Nairobi CBD", "Made to measure.<br><em>Ready in time.</em>",
     "Bespoke suits, wedding outfits and African attire, cut to your measurements by Peter Munyao and delivered when we said we would.",
-    BTN_ORDER + BTN_FAB, sub=False, pos="center 20%",
+    BTN_ORDER + BTN_FAB, sub=False, pos="center 0%",
     extra='<div class="proof"><span><span class="stars">★★★★★</span> <b>5.0</b> on Google</span><span><b>9 years</b> of tailoring</span><span>Grown on <b>referrals</b></span></div>') + f"""
 <section><div class="wrap"><div class="promise rv"><div><b>In time</b><span>Not just on time. We say upfront if a date is too tight.</span></div><div><b>Your pattern</b><span>Every piece cut from your own measurements.</span></div><div><b>We come to you</b><span>Measurements at your location if you can’t come in.</span></div><div><b>Honest prices</b><span>A clear quote before we cut a single thread.</span></div></div></div></section>
 <section class="dark2 glow"><div class="wrap"><div class="hd"><div><span class="eyebrow">What we make</span><h2 class="rv">Dressed for the days <em>that matter</em></h2></div><a class="more" href="services.html">All services →</a></div>
@@ -112,7 +112,7 @@ pages["services.html"] = head("Services | Munyao Mbui Sartorial", "Bespoke suits
 # ---------- fabrics ----------
 cred = "".join(f'<li><b>{n}</b>: {who}, <a href="{u}" target="_blank" rel="noopener">{lic}</a></li>' for n, who, lic, u in FABRIC_SOURCES)
 pages["fabrics.html"] = head("Fabrics | Munyao Mbui Sartorial", "Browse suiting, tweed and check, linen, evening, shirting and African print fabrics. Add the ones you like to your order and send it on WhatsApp.", "fabrics.html") + header("fabrics.html") + hero(
-    "mm-14", "Choose your cloth", "The <em>fabric</em> book",
+    "mm-12", "Choose your cloth", "The <em>fabric</em> book",
     "Browse the cloth, tap <b>Add to order</b> on the ones you like, and tell us what to make. Your choices go to us on WhatsApp in one message.",
     '<a class="btn btn-p" href="#all">Browse fabrics</a><a class="btn btn-o" href="order.html">View my order</a>', pos="center 30%") + f"""
 <section id="all"><div class="wrap"><span class="eyebrow">{len(__import__('re').findall('id:', open(R + 'assets/js/data.js', encoding='utf-8').read().split('window.FCATS')[0]))} fabrics</span><h2 class="rv">Find your <em>cloth</em></h2>

@@ -306,7 +306,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g2);box-
   .split{grid-template-columns:1fr;gap:44px}
   /* hero: photo on top, text underneath on phones */
   .hero,.hero.sub{min-height:0;display:block}
-  .hero .ph{position:relative;width:100%;height:min(118vw,560px);-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+  .hero .ph{position:relative;width:100%;margin-top:68px;height:min(118vw,560px);-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
   .hero::after{background:radial-gradient(80% 40% at 0% 100%,rgba(217,179,94,.16),transparent 70%),linear-gradient(180deg,rgba(10,10,10,.55) 0,rgba(10,10,10,0) 18%)}
   .hero .in{padding:0 0 64px;margin-top:-90px}
 }
