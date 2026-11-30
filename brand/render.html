@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:transparent}
+.v{display:none}
+body[data-v] .v{display:flex}
+/* full lockup, square, black disc like the original */
+.lock{width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#1b1712 0,#0A0A0A 62%);flex-direction:column;align-items:center;justify-content:center}
+.lock img{width:470px;margin-top:-40px}
+.wm{font:600 52px 'Cinzel',serif;letter-spacing:.06em;margin-top:34px;background:linear-gradient(180deg,#F6E3A6,#D9B35E 45%,#A07A2C);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.tg{font:italic 500 54px 'Cormorant Garamond',serif;letter-spacing:.04em;color:#D9B35E;margin-top:8px}
+/* horizontal lockup on black */
+.hz{width:1600px;height:400px;background:#0A0A0A;align-items:center;justify-content:center;gap:48px}
+.hz img{width:300px}
+.hz .wm{margin:0;font-size:70px}.hz .tg{font-size:60px;margin-top:4px}
+/* mark only, transparent */
+.mk{width:1024px;height:1024px;align-items:center;justify-content:center}
+.mk img{width:880px}
+/* favicon tile */
+.fv{width:1024px;height:1024px;background:#0A0A0A;border-radius:0;align-items:center;justify-content:center}
+.fv img{width:760px;margin-top:40px}
+/* og card */
+.og{width:1200px;height:630px;background:radial-gradient(60% 90% at 78% 50%,rgba(217,179,94,.20),transparent 70%),linear-gradient(120deg,#060606,#14110c 60%,#0A0A0A);align-items:center;gap:60px;padding:0 90px;box-sizing:border-box}
+.og img{width:300px}
+.og .wm{margin:0;font-size:60px;line-height:1.15;white-space:normal}
+.og .tg{font-size:44px}
+.og .ln{font:500 30px 'Cormorant Garamond',serif;color:#E9E2D2;margin-top:26px;font-style:normal}
+.og .rule{height:2px;width:120px;background:linear-gradient(90deg,#D9B35E,transparent);margin:22px 0 0}
+.og2{width:1200px;height:630px;position:relative;background:#080808;overflow:hidden}
+.og2 .ph{position:absolute;left:0;top:0;width:640px;height:630px;background:url(og-photo.jpg) center 28%/cover}
+.og2 .fd{position:absolute;inset:0;background:radial-gradient(55% 80% at 80% 50%,rgba(217,179,94,.18),transparent 70%),linear-gradient(90deg,rgba(8,8,8,0) 0,rgba(8,8,8,0) 280px,rgba(8,8,8,.85) 520px,#080808 640px)}
+.og2 .tx{position:absolute;left:600px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center}
+.og2 .wm{margin:0;font-size:62px;line-height:1.12;white-space:normal}
+.og2 .tg{font-size:44px;margin-top:10px}
+.og2 .ln{font:500 29px 'Cormorant Garamond',serif;color:#E9E2D2;margin-top:24px}
+.og2 .rule{height:2px;width:120px;background:linear-gradient(90deg,#D9B35E,transparent);margin:22px 0 0}
+</style></head><body>
+<div class="v lock" id="lock"><img src="mark.svg"><div class="wm">MUNYAO MBUI SARTORIAL</div><div class="tg">Elegance · Edge · Class</div></div>
+<div class="v hz" id="hz"><img src="mark.svg"><div><div class="wm">MUNYAO MBUI SARTORIAL</div><div class="tg">Elegance · Edge · Class</div></div></div>
+<div class="v mk" id="mk"><img src="mark.svg"></div>
+<div class="v fv" id="fv"><img src="mark.svg"></div>
+<div class="v og" id="og"><img src="mark.svg"><div><div class="wm">MUNYAO MBUI<br>SARTORIAL</div><div class="tg">Elegance · Edge · Class</div><div class="rule"></div><div class="ln">Bespoke, made-to-measure tailoring · Nairobi CBD</div></div></div>
+<div class="v og2" id="og2"><div class="ph"></div><div class="fd"></div><div class="tx"><div class="wm">MUNYAO MBUI<br>SARTORIAL</div><div class="tg">Elegance · Edge · Class</div><div class="rule"></div><div class="ln">Bespoke, made-to-measure tailoring<br>Tom Mboya Street, Nairobi CBD</div></div></div>
+<script>const v=location.hash.slice(1)||'lock';document.body.dataset.v=v;document.querySelectorAll('.v').forEach(e=>{if(e.id!==v)e.remove()});</script>
+</body></html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Munyao Mbui Sartorial">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#F6E3A6"/>
+      <stop offset=".38" stop-color="#D9B35E"/>
+      <stop offset=".72" stop-color="#B38A36"/>
+      <stop offset="1" stop-color="#7E5C1E"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#g)" stroke-width="19" stroke-linejoin="round" stroke-linecap="butt">
+    <path d="M26 140 L66 22 L100 124 L134 22 L174 140"/>
+  </g>
+  <g fill="url(#g)" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round">
+    <circle cx="100" cy="20" r="9"/>
+    <path d="M93 33 H107 L104.5 44 H95.5 Z"/>
+    <path d="M95.5 46 H104.5 L111 92 L100 106 L89 92 Z"/>
+  </g>
+</svg>
